@@ -2,7 +2,7 @@
 
 
 Start a new run
-Fri Dec 18 2026 21:22:30 GMT+0000 (Coordinated Universal Time)
+Sat Dec 19 2026 00:56:26 GMT+0000 (Coordinated Universal Time)
 
 
 
@@ -14,13 +14,13 @@ Fri Dec 18 2026 21:22:30 GMT+0000 (Coordinated Universal Time)
 ## For Webpage Title: US Geography Quiz URL: https://coloradoquiz.web.app/quiz/us-geography: 
 
 
-Total load time is 1.592 seconds
+Total load time is 1.646 seconds
 
 
 98% of CSS is unused, 8 total stylesheets
 
 
-64% of JS is unused
+62% of JS is unused
 
 
 End of report for Webpage Title: US Geography Quiz URL: https://coloradoquiz.web.app/quiz/us-geography
@@ -37,7 +37,7 @@ Total load time is 1.983 seconds
 98% of CSS is unused, 8 total stylesheets
 
 
-63% of JS is unused
+64% of JS is unused
 
 
 End of report for Webpage Title: US History Quiz URL: https://coloradoquiz.web.app/quiz/us-history
@@ -48,7 +48,7 @@ End of report for Webpage Title: US History Quiz URL: https://coloradoquiz.web.a
 ## For Webpage Title: US Civics Quiz URL: https://coloradoquiz.web.app/quiz/us-civics: 
 
 
-Total load time is 1.089 seconds
+Total load time is 1.365 seconds
 
 
 98% of CSS is unused, 8 total stylesheets
@@ -63,8 +63,8 @@ End of report for Webpage Title: US Civics Quiz URL: https://coloradoquiz.web.ap
 End of run
 
 
-The whole thing took 0.11036666666666667 minutes.
-Fri Dec 18 2026 21:22:36 GMT+0000 (Coordinated Universal Time)
+The whole thing took 0.12878333333333333 minutes.
+Sat Dec 19 2026 00:56:34 GMT+0000 (Coordinated Universal Time)
 
 
 
