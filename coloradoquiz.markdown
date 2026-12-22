@@ -2,7 +2,7 @@
 
 
 Start a new run
-Tue Dec 22 2026 04:39:04 GMT+0000 (Coordinated Universal Time)
+Tue Dec 22 2026 12:14:51 GMT+0000 (Coordinated Universal Time)
 
 
 
@@ -14,13 +14,13 @@ Tue Dec 22 2026 04:39:04 GMT+0000 (Coordinated Universal Time)
 ## For Webpage Title: US Geography Quiz URL: https://coloradoquiz.web.app/quiz/us-geography: 
 
 
-Total load time is 1.262 seconds
+Total load time is 1.978 seconds
 
 
-91% of CSS is unused, 9 total stylesheets
+91% of CSS is unused, 8 total stylesheets
 
 
-64% of JS is unused
+73% of JS is unused
 
 
 End of report for Webpage Title: US Geography Quiz URL: https://coloradoquiz.web.app/quiz/us-geography
@@ -31,13 +31,13 @@ End of report for Webpage Title: US Geography Quiz URL: https://coloradoquiz.web
 ## For Webpage Title: US History Quiz URL: https://coloradoquiz.web.app/quiz/us-history: 
 
 
-Total load time is 1.164 seconds
+Total load time is 1.113 seconds
 
 
 91% of CSS is unused, 8 total stylesheets
 
 
-64% of JS is unused
+63% of JS is unused
 
 
 End of report for Webpage Title: US History Quiz URL: https://coloradoquiz.web.app/quiz/us-history
@@ -48,13 +48,13 @@ End of report for Webpage Title: US History Quiz URL: https://coloradoquiz.web.a
 ## For Webpage Title: US Civics Quiz URL: https://coloradoquiz.web.app/quiz/us-civics: 
 
 
-Total load time is 1.298 seconds
+Total load time is 1.174 seconds
 
 
-91% of CSS is unused, 8 total stylesheets
+91% of CSS is unused, 9 total stylesheets
 
 
-72% of JS is unused
+65% of JS is unused
 
 
 End of report for Webpage Title: US Civics Quiz URL: https://coloradoquiz.web.app/quiz/us-civics
@@ -63,8 +63,8 @@ End of report for Webpage Title: US Civics Quiz URL: https://coloradoquiz.web.ap
 End of run
 
 
-The whole thing took 0.0986 minutes.
-Tue Dec 22 2026 04:39:10 GMT+0000 (Coordinated Universal Time)
+The whole thing took 0.08306666666666666 minutes.
+Tue Dec 22 2026 12:14:56 GMT+0000 (Coordinated Universal Time)
 
 
 
